@@ -1,0 +1,15 @@
+{
+  "target": "overall_score",
+  "rows": 25000,
+  "features": 13,
+  "cv_folds": 5,
+  "mae": 1.9567,
+  "rmse": 2.8602,
+  "r2": 0.9767,
+  "cv_mae": 1.9567,
+  "cv_rmse": 2.8602,
+  "cv_r2": 0.9767,
+  "cv_mae_std": 0.3191,
+  "cv_rmse_std": 0.4191,
+  "cv_r2_std": 0.0062
+}
